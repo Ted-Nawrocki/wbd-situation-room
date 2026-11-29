@@ -4,41 +4,6 @@ permalink: /deal-hub/
 last_updated: 2026-10-01
 ---
 
-<div class="quote-row">
-  <div class="callout" id="quote-wbd">
-    <div class="callout-title">WBD market price <span style="font-weight:400;font-size:12px;">(delists at closing)</span></div>
-    <p>
-      <strong id="wbd-price">Loading…</strong>
-      <span id="wbd-change" style="margin-left:10px;"></span><br/>
-      <span style="color: var(--muted); font-size: 13px;">
-        Source: Finnhub (delayed). Updated <span id="wbd-updated">pending</span>.
-      </span>
-    </p>
-  </div>
-
-  <div class="callout" id="quote-psky">
-    <div class="callout-title">PSKY market price</div>
-    <p>
-      <strong id="psky-price">Loading…</strong>
-      <span id="psky-change" style="margin-left:10px;"></span><br/>
-      <span style="color: var(--muted); font-size: 13px;">
-        Source: Finnhub (delayed). Updated <span id="psky-updated">pending</span>.
-      </span>
-    </p>
-  </div>
-
-  <div class="callout" id="quote-nflx">
-    <div class="callout-title">NFLX market price <span style="font-weight:400;font-size:12px;">(withdrew February 2026)</span></div>
-    <p>
-      <strong id="nflx-price">Loading…</strong>
-      <span id="nflx-change" style="margin-left:10px;"></span><br/>
-      <span style="color: var(--muted); font-size: 13px;">
-        Source: Finnhub (delayed). Updated <span id="nflx-updated">pending</span>.
-      </span>
-    </p>
-  </div>
-</div>
-
 ---
 
 ## Active Corporate Actions
